@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "goit-de-hw-05"
+version = "0.1.0"
+description = ""
+authors = ["k0dima <214964089+k0dima@users.noreply.github.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.13"
+kafka-python = ">=2.0.2"
+six = ">=1.16.0"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
